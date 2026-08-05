@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>운영 프로그램 제작 | 윤꿀하우스</title>
+<meta name="description" content="지점별 손익표, 청소 체크리스트, 예약·매출 대시보드, 월간 리포트를 지금 운영 방식에 맞춰 만듭니다.">
+<meta name="author" content="윤채영 (윤꿀)">
+<meta name="theme-color" content="#FFB347">
+<link rel="canonical" href="https://yoonkkulhouse.com/service-program.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="윤꿀하우스">
+<meta property="og:title" content="운영 프로그램 제작 | 윤꿀하우스">
+<meta property="og:description" content="지점별 손익표, 청소 체크리스트, 예약·매출 대시보드, 월간 리포트를 지금 운영 방식에 맞춰 만듭니다.">
+<meta property="og:image" content="https://yoonkkulhouse.com/assets/img/ahyeon-1-lg.jpg">
+<meta property="og:url" content="https://yoonkkulhouse.com/service-program.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-base="">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="index.html" aria-label="윤꿀하우스 홈">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M7.5 23.2 24 9.4l16.5 13.8" fill="none" stroke="#B0762A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 21.6V38h24V21.6" fill="none" stroke="#B0762A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="19" y="25.5" width="10" height="10" rx="1.6" fill="none" stroke="#B0762A" stroke-width="2.4"/>
+        <path d="M24 25.5v10M19 30.5h10" stroke="#B0762A" stroke-width="2.2" stroke-linecap="round"/>
+        <ellipse cx="39.5" cy="10.5" rx="4.6" ry="3.4" fill="#FFB347"/>
+        <path d="M38.2 7.6v5.8M40.6 7.9v5.2" stroke="#7A5320" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M38.6 7.4c-.6-1.6.4-2.8 1.6-2.4" stroke="#7A5320" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">윤꿀하우스</span>
+        <span class="brand__sub">Yoonkkul House</span>
+      </span>
+    </a>
+    <nav aria-label="주요 메뉴">
+      <ul class="menu" id="menu">
+      <li class="menu__item"><a class="menu__link" href="about.html">윤꿀 소개</a></li>
+      <li class="menu__item menu__item--has">
+        <button class="menu__link" aria-expanded="false" aria-controls="dropSvc" aria-current="page">서비스
+          <svg class="menu__chev" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.7 6 7.7l3-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="drop" id="dropSvc">
+        <a href="service-automation.html"><b>운영 자동화 구축</b><span>예약·응대·청소·정산을 하나로 연결합니다</span></a>
+        <a href="service-branding.html"><b>브랜드 컨설팅</b><span>어떤 손님을 받을지부터 정리합니다</span></a>
+        <a href="service-website.html"><b>홈페이지 제작</b><span>플랫폼 밖에서 문의를 받는 통로</span></a>
+        <a href="service-program.html"><b>운영 프로그램 제작</b><span>손익표·체크리스트·대시보드</span></a>
+        <hr>
+        <a href="services.html"><b>서비스 전체 보기</b><span>진행 방식과 비용 기준까지</span></a>
+        <a href="owners.html"><b>건물주 · 임대인 안내</b><span>공실을 체류상품으로 검토합니다</span></a>
+        </div>
+      </li>
+      <li class="menu__item"><a class="menu__link" href="spaces.html">운영 공간</a></li>
+      <li class="menu__item"><a class="menu__link" href="class.html">강의 · 교육</a></li>
+      <li class="menu__item"><a class="menu__link" href="notes.html">운영 노트</a></li>
+        <li><a class="btn btn--primary btn--sm" href="contact.html">상담 신청</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--sm nav__cta" href="contact.html">상담 신청</a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="메뉴 열기">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <path d="M4 8h18M4 13h18M4 18h18" stroke="#2E2620" stroke-width="1.9" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<section class="phero">
+  <div class="wrap">
+    <nav class="crumb" aria-label="현재 위치">
+      <a href="index.html">홈</a>
+      <span>/</span>
+      <a href="services.html">서비스</a>
+      <span>/</span>
+      <em style='font-style:normal;color:var(--ink-2)'>운영 프로그램 제작</em>
+    </nav>
+    <div class="phero__grid">
+      <div>
+        <p class="eyebrow reveal">Service 04</p>
+        <h1 class="reveal" data-d="1">남의 양식에 내 운영을<br>맞추지 않아도 됩니다.</h1>
+        <p class="phero__lead reveal" data-d="2">지점 수, 청소 인력, 채널 구성에 맞춰 실제로 쓰게 되는 문서와 화면을 만듭니다. 화려한 프로그램보다 매일 열어보게 되는 표가 훨씬 오래 갑니다.</p>
+      </div>
+      <ul class="phero__side reveal" data-d="2">
+        <li>손익표 · 체크리스트 · 대시보드 · 리포트</li>
+        <li>이미 있는 도구부터 조합하고, 필요할 때 확장</li>
+        <li>직접 고쳐 쓸 수 있는 형태로 인계</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid-2" style="gap:clamp(28px,4vw,56px);align-items:start">
+      <div class="prose reveal">
+        <h3 style="margin-top:0">인터넷에서 받은 양식이 오래 못 가는 이유</h3>
+        <p>운영 양식을 받아서 써 본 분들은 대부분 몇 주 만에 놓습니다.
+           내 지점 수와 맞지 않고, 내가 쓰는 채널의 수수료 구조가 반영되어 있지 않고,
+           청소를 맡기는 방식이 달라서 칸을 채울 수가 없기 때문입니다.</p>
+        <p>결국 <b>채우는 게 일이 되는 순간</b> 아무도 열어보지 않습니다.
+           그래서 저는 양식을 드리는 게 아니라, 지금 운영하는 방식을 먼저 보고
+           <b>손이 가장 덜 가면서 판단에 필요한 정보가 나오는 형태</b>로 만듭니다.</p>
+        <p>중요한 건 예쁜 화면이 아니라 매달 같은 자리에서 같은 숫자를 볼 수 있는가입니다.
+           그게 되면 지점을 늘릴지 줄일지, 가격을 올릴지 내릴지 판단이 섭니다.</p>
+      </div>
+      <div class="box reveal" data-d="1">
+        <h3 class="h3">이런 분께 맞습니다</h3>
+        <ul class="checks" style="margin-top:16px">
+          <li>지점별로 <b>얼마 남는지</b> 정확히 모를 때</li>
+          <li>청소·비품 관리를 카톡으로만 하고 있을 때</li>
+          <li>매달 정산에 며칠씩 걸릴 때</li>
+          <li>직원이나 파트너에게 넘길 문서가 없을 때</li>
+          <li>여러 채널 매출이 흩어져 있을 때</li>
+          <li>지점을 늘릴지 판단할 근거가 없을 때</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--cream">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow reveal">What we build</p>
+      <h2 class="h2 reveal" data-d="1">만들어 드리는 것</h2>
+      <p class="lead reveal" data-d="2">전부 필요하지 않습니다. 지금 규모에 맞는 것부터 만들고, 늘어나면 붙입니다.</p>
+    </div>
+    <div class="tbl-wrap reveal">
+      <table class="tbl">
+        <thead><tr><th>항목</th><th>담기는 내용</th><th>이걸로 판단하는 것</th></tr></thead>
+        <tbody>
+          <tr><td>지점별 손익표</td>
+            <td>채널별 매출, 플랫폼 수수료, 임대료, 관리비, 청소비, 소모품, 수리비, 순이익</td>
+            <td>이 지점을 유지할지, 모델을 바꿀지, 정리할지</td></tr>
+          <tr><td>청소 · 비품 체크리스트</td>
+            <td>턴오버 항목, 사진 검수 기준, 비품 재고 확인 주기, 교체 시점</td>
+            <td>청소 품질이 흔들리는 지점이 어디인지</td></tr>
+          <tr><td>예약 · 매출 대시보드</td>
+            <td>기간별 예약률, 평균 숙박일, 채널 비중, 공실 기간, 취소율</td>
+            <td>가격을 올릴 시기인지, 최소 숙박일을 조정할 때인지</td></tr>
+          <tr><td>월간 리포트 양식</td>
+            <td>지점별 요약, 이번 달 이슈, 다음 달 조치, 지표 변화</td>
+            <td>매달 무엇을 바꿔야 하는지</td></tr>
+          <tr><td>응대 템플릿 모음</td>
+            <td>상황별 문구, 다국어 안내, 환불·사고 상황 표준 답변</td>
+            <td>누가 답해도 같은 품질이 나오는지</td></tr>
+          <tr><td>운영 매뉴얼</td>
+            <td>지점별 출입 방법, 장비 위치, 협력업체 연락처, 사고 대응 순서</td>
+            <td>다른 사람에게 맡길 수 있는 상태인지</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow reveal">Roadmap</p>
+      <h2 class="h2 reveal" data-d="1">한 번에 프로그램을 만들지 않습니다</h2>
+      <p class="lead reveal" data-d="2">처음부터 전용 소프트웨어를 개발하면 대부분 비용만 쓰고 안 씁니다. 세 단계로 나눠서 확인하며 갑니다.</p>
+    </div>
+    <ol class="nlist reveal">
+      <li><span class="n">1단계</span><div><h4>있는 도구를 조합합니다</h4>
+        <p>시트, 예약 채널, 메시지 도구, 문서를 지금 운영에 맞게 연결합니다.
+           개발 없이 시작할 수 있고, 무엇이 실제로 필요한지 여기서 드러납니다. 대부분 여기서 충분합니다.</p></div></li>
+      <li><span class="n">2단계</span><div><h4>반복되는 부분만 자동으로 넘깁니다</h4>
+        <p>매번 손으로 옮기던 데이터, 매달 같은 방식으로 만들던 리포트를 자동화합니다.
+           도구 사이를 잇는 작업이라 개발보다 비용이 훨씬 적게 듭니다.</p></div></li>
+      <li><span class="n">3단계</span><div><h4>그래도 부족하면 전용 화면을 검토합니다</h4>
+        <p>지점 수가 늘어 도구 조합으로 감당이 안 되는 시점에만 전용 프로그램을 논의합니다.
+           개발비, 유지보수, 보안, 장애 대응까지 계속 드는 비용이라 그 전에 반드시 필요성을 확인합니다.</p></div></li>
+    </ol>
+    <div class="callout reveal" style="margin-top:26px">
+      <b>솔직하게 말씀드리면</b>
+      <p>“전용 프로그램을 만들어 드립니다”가 파는 쪽에는 유리합니다. 금액이 크고 오래 걸리니까요.
+         하지만 대부분의 호스트에게는 잘 만든 표 한 장과 정리된 체크리스트가 훨씬 오래 남습니다.
+         필요 없는 단계는 넘어가자고 말씀드리는 편입니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap wrap--narrow">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow eyebrow--center reveal">FAQ</p>
+      <h2 class="h2 reveal" data-d="1">이 서비스에 자주 나오는 질문</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>엑셀이나 구글 시트로 만드나요?</summary><p class="faq__a">대부분 그렇습니다. 직접 열어서 고칠 수 있고, 다른 사람과 나눠 쓰기 쉽고, 유지비가 들지 않기 때문입니다. 규모가 커져 시트로 감당이 안 될 때 다음 방식을 논의합니다.</p></details>
+      <details><summary>지금 쓰는 방식이 있는데 다 바꿔야 하나요?</summary><p class="faq__a">아니요. 이미 잘 굴러가는 부분은 그대로 두고 비어 있는 곳만 채웁니다. 익숙한 방식을 억지로 바꾸면 결국 안 쓰게 됩니다.</p></details>
+      <details><summary>만들어 주신 뒤에 제가 고칠 수 있나요?</summary><p class="faq__a">고칠 수 있는 형태로 만드는 것이 목적입니다. 수식이나 구조를 설명한 문서를 함께 드리고, 인수인계에서 직접 수정해 보시는 시간을 갖습니다.</p></details>
+      <details><summary>지점이 하나인데도 필요할까요?</summary><p class="faq__a">한 곳이면 간단한 손익표와 체크리스트만으로 충분한 경우가 많습니다. 그 정도만 만들자고 말씀드립니다. 늘릴 계획이 있으시면 늘어날 것을 감안한 구조로 잡아둡니다.</p></details>
+    </div>
+  </div>
+</section><section class="section section--cream">
+  <div class="wrap">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow eyebrow--center reveal">Other services</p>
+      <h2 class="h2 reveal" data-d="1">다른 서비스</h2>
+    </div>
+    <div class="grid-3">
+      <a class="card card--hover reveal" href="service-automation.html">
+        <h3 class="h4">운영 자동화 구축</h3>
+        <p>예약·응대·청소·정산을 하나로 연결합니다</p>
+        <span class="card__more">자세히 보기 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10L10 4M10 4H5.2M10 4v4.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="card card--hover reveal" href="service-branding.html">
+        <h3 class="h4">브랜드 컨설팅</h3>
+        <p>어떤 손님을 받을지부터 정리합니다</p>
+        <span class="card__more">자세히 보기 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10L10 4M10 4H5.2M10 4v4.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="card card--hover reveal" href="service-website.html">
+        <h3 class="h4">홈페이지 제작</h3>
+        <p>플랫폼 밖에서 문의를 받는 통로</p>
+        <span class="card__more">자세히 보기 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10L10 4M10 4H5.2M10 4v4.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section><section class="cta">
+  <div class="wrap">
+    <h2 class="reveal">지금 어떤 숫자를 몰라서 답답하신가요?</h2>
+    <p class="reveal" data-d="1">지점별 손익인지, 청소 품질인지, 공실 기간인지에 따라 만드는 것이 달라집니다.</p>
+    <div class="btn-row btn-row--center reveal" data-d="2">
+      <a class="btn btn--primary" href="contact.html?topic=운영 프로그램 제작">상담 신청하기</a>
+      <a class="btn btn--ghost" href="service-automation.html">운영 자동화 보기</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M7.5 23.2 24 9.4l16.5 13.8" fill="none" stroke="#B0762A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 21.6V38h24V21.6" fill="none" stroke="#B0762A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="19" y="25.5" width="10" height="10" rx="1.6" fill="none" stroke="#B0762A" stroke-width="2.4"/>
+        <path d="M24 25.5v10M19 30.5h10" stroke="#B0762A" stroke-width="2.2" stroke-linecap="round"/>
+        <ellipse cx="39.5" cy="10.5" rx="4.6" ry="3.4" fill="#FFB347"/>
+        <path d="M38.2 7.6v5.8M40.6 7.9v5.2" stroke="#7A5320" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M38.6 7.4c-.6-1.6.4-2.8 1.6-2.4" stroke="#7A5320" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      </svg>
+          <span class="brand__text">
+            <span class="brand__name">윤꿀하우스</span>
+            <span class="brand__sub">Yoonkkul House</span>
+          </span>
+        </a>
+        <p class="foot__tag">공간의 가치를 높이고, 운영은 더 쉽게.<br>잘 꾸민 숙소보다 잘 돌아가는 숙소를 만듭니다.</p>
+      </div>
+      <div class="foot__col">
+        <h5>윤꿀하우스</h5>
+        <ul>
+          <li><a href="about.html">윤꿀 소개</a></li>
+          <li><a href="spaces.html">운영 공간</a></li>
+          <li><a href="notes.html">운영 노트</a></li>
+          <li><a href="faq.html">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <h5>호스트 서비스</h5>
+        <ul>
+          <li><a href="service-automation.html">운영 자동화 구축</a></li>
+          <li><a href="service-branding.html">브랜드 컨설팅</a></li>
+          <li><a href="service-website.html">홈페이지 제작</a></li>
+          <li><a href="service-program.html">운영 프로그램 제작</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <h5>그 외</h5>
+        <ul>
+          <li><a href="services.html">서비스 전체</a></li>
+          <li><a href="class.html">강의 · 교육</a></li>
+          <li><a href="owners.html">건물주 · 임대인</a></li>
+          <li><a href="contact.html">상담 신청</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__bot">
+      <span>© <span data-year>2026</span> 윤꿀하우스 · 윤채영</span>
+      <span>운영 채널 : 에어비앤비 · 부킹닷컴 · 삼삼엠투 · 리브애니웨어 · 엔코스테이 · 피터팬</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
